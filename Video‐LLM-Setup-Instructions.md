@@ -177,3 +177,24 @@ weights/
         └── trainer_state.json
 ```
 2. Place the [VTimeLLM repository](https://github.com/huangb23/VTimeLLM) in the `models` directory.
+
+# Video-ChatGPT
+1. Follow the instructions on https://github.com/mbzuai-oryx/Video-ChatGPT/blob/main/docs/offline_demo.md to download the necessary weights. To use the provided config files, place the weights as follows:
+* Place the prepared LLaVA and Video-ChatGPT weights in `weights/videochatgpt`.
+```
+weights/
+└── videochatgpt
+    ├── LLaVA-7B-Lightening-v1-1
+    │   ├── added_tokens.json
+    │   ├── config.json
+    │   ├── generation_config.json
+    │   ├── pytorch_model-00001-of-00002.bin
+    │   ├── pytorch_model-00002-of-00002.bin
+    │   ├── pytorch_model.bin.index.json
+    │   ├── README.md
+    │   ├── special_tokens_map.json
+    │   ├── tokenizer_config.json
+    │   └── tokenizer.model
+    └── video_chatgpt-7B.bin
+```
+2. Place the [Video-ChatGPT repository](https://github.com/mbzuai-oryx/Video-ChatGPT) in the `models` directory.
