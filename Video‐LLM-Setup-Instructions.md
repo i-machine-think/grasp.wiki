@@ -2,7 +2,7 @@
 1. Follow the instructions on https://github.com/yxuansu/PandaGPT/tree/main/pretrained_ckpt#1-prepare-vicuna-checkpoint and https://github.com/yxuansu/PandaGPT?tab=readme-ov-file#2-running-pandagpt-demo-back-to-top to download the necessary weights. To use the provided config files, place the weights as follows:
 * Generate the Vicuna weights in the directories `weights/vicuna/7b_v0` and `weights/vicuna/13b_v0`.
 * Place Imagebind weights in `weights/imagebind`.
-* PandaGPT delta weights should be placed in `weights/pandagpt`:
+* PandaGPT delta weights should be placed in `weights/pandagpt`.
 ```
 weights/
 ├── imagebind
@@ -52,7 +52,7 @@ weights/
 * Generate the Vicuna weights in the directories `weights/vicuna/7b_v0` and `weights/vicuna/13b_v0`.
 * Place Imagebind weights in `weights/imagebind`.
 * Place MiniGPT-4 weights in `weights/minigpt4` (These weights can be downloaded at https://huggingface.co/spaces/zylj/MiniGPT-4/tree/main).
-* Place the fine-tuned Vicuna weights in `weights/videollama`
+* Place the fine-tuned Vicuna weights in `weights/videollama`.
 ```
 weights/
 ├── imagebind
@@ -97,7 +97,7 @@ weights/
 * Generate the Vicuna weights in the directories `weights/vicuna/7b_v0` and `weights/vicuna/13b_v0`.
 * Place Imagebind weights in `weights/imagebind`.
 * Place MiniGPT-4 weights in `weights/minigpt4` (These weights can be downloaded at https://huggingface.co/spaces/zylj/MiniGPT-4/tree/main).
-* Place the fine-tuned Vicuna weights in `weights/videollama`
+* Place the fine-tuned Vicuna weights in `weights/videollama`.
 ```
 weights/
 ├── imagebind
@@ -140,7 +140,7 @@ weights/
 1. Follow the instructions on https://github.com/huangb23/VTimeLLM/blob/673312a8f7e18caec9af716cf7b44d3b70ccebfd/docs/offline_demo.md to download the necessary weights. To use the provided config files, place the weights as follows:
 * Place the clip weights in `weights/clip`.
 * Place the vicuna weights in `weights/vicuna`.
-* Place the VTimeLLM weights in `weights/vtimellm`
+* Place the VTimeLLM weights in `weights/vtimellm`.
 ```
 weights/
 ├── clip
