@@ -5,7 +5,7 @@ We use the ML-Agents Unity plugin to generate videos through Python, i.e. every 
 #### 1. New scene
 New scenes should be created in `Assets/Scenes`. The `Room` prefab in `Assets/Resources/Prefabs` can be used to start with a blank room in the scene.
 
-#### 2. Test setup
+#### 2. Test Design
 The next step should be to create a GameObject in the scene that contains all the elements necessary for the setup of the new test. In our scenes, this GameObject is always referred to as `Apparatus`. You can copy one of these objects from existing scenes into your new scene to start with. Dynamic objects in the experiment should be attached with either the `ExperimentComponent` or `MovingExperimentComponent` scripts that can be found in `Assets/Scripts`: `ExperimentComponent` is any dynamic object that is moving passively, e.g. due to gravity, while `MovingExperimentComponent` is any dynamic object that is actively being moved to a target.
 
 #### 3. Test Logic
